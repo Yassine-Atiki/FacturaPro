@@ -1,0 +1,102 @@
+{
+  "articles": [
+    {
+      "id": 1,
+      "designation": "Ordinateur portable",
+      "prix_unitaire": 8500,
+      "categorie_id": 1
+    },
+    {
+      "id": 2,
+      "designation": "Écran 27 pouces",
+      "prix_unitaire": 2200,
+      "categorie_id": 1
+    },
+    {
+      "id": 3,
+      "designation": "Consultation IT",
+      "prix_unitaire": 800,
+      "categorie_id": 2
+    },
+    {
+      "id": 4,
+      "designation": "Maintenance mensuelle",
+      "prix_unitaire": 1500,
+      "categorie_id": 2
+    },
+    {
+      "id": 5,
+      "designation": "Formation React",
+      "prix_unitaire": 3500,
+      "categorie_id": 3
+    },
+    {
+      "id": 6,
+      "designation": "Formation Node.js",
+      "prix_unitaire": 3200,
+      "categorie_id": 3
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "nom": "Informatique",
+      "tva": 20
+    },
+    {
+      "id": 2,
+      "nom": "Services",
+      "tva": 10
+    },
+    {
+      "id": 3,
+      "nom": "Formation",
+      "tva": 0
+    }
+  ],
+  "parametres": {
+    "nom_entreprise": "FacturaPro SARL",
+    "adresse": "123 Avenue Mohammed V, Casablanca",
+    "telephone": "+212 5 22 00 00 00",
+    "email": "contact@facturapro.ma",
+    "devise_par_defaut": "MAD",
+    "logo_url": "",
+    "logo_path": "/uploads/logos/logo-1781556270962.png",
+    "archive_months": 12,
+    "societes": [
+      {
+        "id": "soc1",
+        "nom": "FacturaPro SARL",
+        "adresse": "123 Avenue Mohammed V, Casablanca",
+        "telephone": "+212 5 22 00 00 00",
+        "email": "contact@facturapro.ma",
+        "logo_url": ""
+      },
+      {
+        "id": "soc2",
+        "nom": "FacturaPro Europe",
+        "adresse": "45 Rue de Rivoli, Paris",
+        "telephone": "+33 1 42 00 00 00",
+        "email": "europe@facturapro.com",
+        "logo_url": ""
+      }
+    ],
+    "devises": [
+      {
+        "code": "MAD",
+        "symbole": "DH",
+        "taux": 1
+      },
+      {
+        "code": "EUR",
+        "symbole": "€",
+        "taux": 0.092
+      },
+      {
+        "code": "USD",
+        "symbole": "$",
+        "taux": 0.1
+      }
+    ]
+  }
+}
